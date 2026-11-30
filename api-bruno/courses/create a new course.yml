@@ -1,0 +1,22 @@
+info:
+  name: create a new course
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/courses"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "herbology",
+        "teacher": 2
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

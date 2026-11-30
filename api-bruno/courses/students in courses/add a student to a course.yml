@@ -1,0 +1,15 @@
+info:
+  name: add a student to a course
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/courses/5/students/3"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

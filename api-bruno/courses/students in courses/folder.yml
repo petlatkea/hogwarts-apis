@@ -1,0 +1,6 @@
+info:
+  name: students in courses
+  type: folder
+  seq: 1
+
+request: {}

@@ -1,0 +1,22 @@
+info:
+  name: create a new student
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/students"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Cho Chang",
+        "house": 3
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
