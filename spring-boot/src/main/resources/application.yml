@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: hogwarts-api
+  config:
+    import: optional:file:.env[.properties],optional:file:../.env[.properties]
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME} 
+    username: ${DB_USER:hogwarts}
+    password: ${DB_PASSWORD:hogwarts}
+  mvc:
+    problemdetails:
+      enabled: true   # RFC 9457 error bodies for validation / malformed-request errors
+
+server:
+  port: ${PORT:8080}
