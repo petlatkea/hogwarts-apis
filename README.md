@@ -8,18 +8,21 @@ hogwarts-api/
 ├── database/init/
 │   ├── 01-schema.sql         # tables, constraints, indexes
 │   └── 02-seed.sql           # sample data
+├── dotnet-aspnetcore/        # .NET 10 · ASP.NET Core Minimal APIs · Dapper + Npgsql (plain SQL, no ORM).
+├── python-fastapi/           # Python 3.11+ · FastAPI · psycopg 3 (async, connection pool) · plain SQL · Pydantic v2.
 └── spring-boot/              # Java 21 · Spring Boot 3 · Maven · JdbcClient (plain SQL)
 ```
 
-## Run the Spring Boot version
-
+## Run
 ```bash
 docker compose up -d                 # from the repo root
-cd spring-boot
-mvn spring-boot:run                  # http://localhost:8080
 ```
+to start database - alternatively use an existing database connection.
 
-Config via env vars: `DB_URL`, `DB_USER`, `DB_PASSWORD`, `PORT` (defaults match docker-compose).
+Run .sql scripts in database/init folder to initialize database - only needed once for all variations of api.
+
+Go to each folder to checkout how to run that version - note that you'll need to have the deployment-environment installed locally!
+
 To reset the database: `docker compose down -v && docker compose up -d`.
 
 ## API contract (shared by all implementations)
