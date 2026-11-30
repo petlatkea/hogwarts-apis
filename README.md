@@ -4,11 +4,13 @@ Several backends, one PostgreSQL database, one API contract.
 
 ```
 hogwarts-api/
+├── api-bruno/                # Bruno Collection for testing the API of any implementation
 ├── docker-compose.yml        # PostgreSQL 17, auto-loads database/init/*.sql
 ├── database/init/
 │   ├── 01-schema.sql         # tables, constraints, indexes
 │   └── 02-seed.sql           # sample data
 ├── dotnet-aspnetcore/        # .NET 10 · ASP.NET Core Minimal APIs · Dapper + Npgsql (plain SQL, no ORM).
+├── php-laravel/              # PHP 8.2+ · Laravel 12 · plain SQL (no Eloquent) · Form Requests for validation.
 ├── python-fastapi/           # Python 3.11+ · FastAPI · psycopg 3 (async, connection pool) · plain SQL · Pydantic v2.
 └── spring-boot/              # Java 21 · Spring Boot 3 · Maven · JdbcClient (plain SQL)
 ```
