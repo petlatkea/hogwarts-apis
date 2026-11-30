@@ -1,0 +1,20 @@
+# One database for every backend; connection settings come from the shared .env
+# (DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD).
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  host: <%= ENV.fetch("DB_HOST", "localhost") %>
+  port: <%= ENV.fetch("DB_PORT", 5432) %>
+  database: <%= ENV.fetch("DB_NAME", "hogwarts") %>
+  username: <%= ENV.fetch("DB_USER", "hogwarts") %>
+  password: <%= ENV.fetch("DB_PASSWORD", "hogwarts") %>
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS", 5) %>
+
+development:
+  <<: *default
+
+test:
+  <<: *default
+
+production:
+  <<: *default

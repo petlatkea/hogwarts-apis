@@ -13,6 +13,7 @@ hogwarts-api/
 ├── nestjs-typescript/        # Node 20+ · NestJS 11 · TypeScript · node-postgres (`pg`, plain SQL) · class-validator.
 ├── php-laravel/              # PHP 8.2+ · Laravel 12 · plain SQL (no Eloquent) · Form Requests for validation.
 ├── python-fastapi/           # Python 3.11+ · FastAPI · psycopg 3 (async, connection pool) · plain SQL · Pydantic v2.
+├── ruby-rails/               # Ruby 3.2+ · Rails 8 (API mode) · PostgreSQL via ActiveRecord's connection with hand-written SQL (no models, no migrations).
 └── spring-boot/              # Java 21 · Spring Boot 3 · Maven · JdbcClient (plain SQL)
 ```
 
